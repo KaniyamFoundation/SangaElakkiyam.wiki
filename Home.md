@@ -10,6 +10,6 @@ cover image size
 
 Font names 
 
-* author name = TAU_Elango_Madhavi 
+* author name = [TAU_Elango_Madhavi](http://www.freetamilfont.com/Thanks.php?f=TAU_Elango_Madhavi.zip&id=736279) 
 * subject = TAU_Elango_Muthu 
 * Book name = TAU_Elango_Guntalakesi
