@@ -2,7 +2,9 @@ Welcome to the SangaElakkiyam wiki!
 
 links - call for event - http://www.kaniyam.com/event-for-creating-cover-images-for-ebooks/
 
-For base images in public domain : https://www.pexels.com/public-domain-images
+For base images in public domain : 
+* https://www.pexels.com/public-domain-images  
+* https://unsplash.com/license
 
 cover image size 
 * width = 1562 
